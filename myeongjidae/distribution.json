@@ -1,0 +1,620 @@
+{
+  "version": "1.0.0",
+  "rss": "<LINK TO RSS FEED>",
+  "discord": {
+    "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+  },
+  "servers": [
+    {
+      "id": "myeongjidae-1.21.4",
+      "name": "myeongjidae (Minecraft 1.21.4)",
+      "description": "myeongjidae Running Minecraft 1.21.4 (Fabric v0.18.4)",
+      "icon": null,
+      "version": "1.0.0",
+      "address": "localhost:25565",
+      "minecraftVersion": "1.21.4",
+      "discord": {
+        "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+      },
+      "mainServer": false,
+      "autoconnect": false,
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.18.4",
+          "name": "Fabric (fabric-loader)",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1944518,
+            "MD5": "56c00fa22e0452e8567be1feae73c3b9",
+            "url": "http://minjunkim0205.iptime.org:8080/repo/lib/net/fabricmc/fabric-loader/0.18.4/fabric-loader-0.18.4.jar"
+          },
+          "subModules": [
+            {
+              "id": "1.21.4-fabric-0.18.4",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2847,
+                "MD5": "e0569044dac310490c11115f51714e8f",
+                "url": "http://minjunkim0205.iptime.org:8080/repo/versions/1.21.4-fabric-0.18.4/1.21.4-fabric-0.18.4.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.9",
+              "name": "Fabric (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126122,
+                "MD5": "6d1dd0482c03a6dc1807d9d004456021",
+                "url": "http://minjunkim0205.iptime.org:8080/repo/lib/org/ow2/asm/asm/9.9/asm-9.9.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.9",
+              "name": "Fabric (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35149,
+                "MD5": "f07383cfbd50f097558341a03b8871e1",
+                "url": "http://minjunkim0205.iptime.org:8080/repo/lib/org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.9",
+              "name": "Fabric (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 74348,
+                "MD5": "8103b3de8f48fb4c7f97efdaa46ce809",
+                "url": "http://minjunkim0205.iptime.org:8080/repo/lib/org/ow2/asm/asm-commons/9.9/asm-commons-9.9.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.9",
+              "name": "Fabric (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51947,
+                "MD5": "912eeaba1a63d574ffc66c651c7c6725",
+                "url": "http://minjunkim0205.iptime.org:8080/repo/lib/org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.9",
+              "name": "Fabric (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 94565,
+                "MD5": "ef5e90e736cd09bc407c1d46a3faba0f",
+                "url": "http://minjunkim0205.iptime.org:8080/repo/lib/org/ow2/asm/asm-util/9.9/asm-util-9.9.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.17.0+mixin.0.8.7",
+              "name": "Fabric (sponge-mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1505269,
+                "MD5": "d27dcb910788a0bd4bea72942a714093",
+                "url": "http://minjunkim0205.iptime.org:8080/repo/lib/net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.21.4",
+              "name": "Fabric (intermediary)",
+              "type": "Library",
+              "artifact": {
+                "size": 701826,
+                "MD5": "d0f4187a62328d4a95f3428434efbd48",
+                "url": "http://minjunkim0205.iptime.org:8080/repo/lib/net/fabricmc/intermediary/1.21.4/intermediary-1.21.4.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "moe.caramel.chat:caramelchat:1.2.2@jar",
+          "name": "CaramelChat",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 163711,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/optionalon/caramelChat-mc1.21.1-fabric-1.2.2.jar",
+            "MD5": "59c8ae912459442c192ff5537bf17f7a"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
+          "id": "me.shedaniel.autoconfig.example:cloth-config:17.0.144@jar",
+          "name": "Cloth Config v17",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1152857,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/required/cloth-config-17.0.144-fabric.jar",
+            "MD5": "07b7d5bc15bdc7387cf8890d0c460b54"
+          }
+        },
+        {
+          "id": "generated.fabricmod:cubes-without-borders:3.0.0+mc1.21.3@jar",
+          "name": "Cubes Without Borders",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 80793,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/required/cwb-fabric-3.0.0+mc1.21.3.jar",
+            "MD5": "4278e7e73cb1337e3a198f1c5b921887"
+          }
+        },
+        {
+          "id": "generated.fabricmod:fabric-api:0.119.4+1.21.4@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2149128,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/required/fabric-api-0.119.4+1.21.4.jar",
+            "MD5": "128a8d042180e7c92567342e21a21a6d"
+          }
+        },
+        {
+          "id": "generated.fabricmod:fabric-language-kotlin:1.13.8+kotlin.2.3.0@jar",
+          "name": "Fabric Language Kotlin",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 7618852,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/required/fabric-language-kotlin-1.13.8+kotlin.2.3.0.jar",
+            "MD5": "964103287b72e606de845420d1a8cc57"
+          }
+        },
+        {
+          "id": "io.grayray75.mods:fpsdisplay:4.3.0+1.21.4@jar",
+          "name": "FPS-Display",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 150706,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/optionaloff/fpsdisplay-4.3.0+1.21.4.jar",
+            "MD5": "efb44212573121c5a0cd41323ea228e9"
+          },
+          "required": {
+            "value": false,
+            "def": false
+          }
+        },
+        {
+          "id": "kr.cosine.simplef3:hqsimplef3:1.0.0@jar",
+          "name": "HQSimpleF3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 71283,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/optionalon/HQSimpleF3-fabric-1.0.0.jar",
+            "MD5": "198798a603b20a7de83f4286d66d3734"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
+          "id": "generated.fabricmod:iris:1.8.8+mc1.21.4@jar",
+          "name": "Iris",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2682702,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/required/iris-fabric-1.8.8+mc1.21.4.jar",
+            "MD5": "59d373e4874efbcb8fb426bdefa588d9"
+          }
+        },
+        {
+          "id": "snownee.jade:jade:17.2.2+fabric@jar",
+          "name": "Jade",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 788296,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/optionalon/Jade-1.21.4-Fabric-17.2.2.jar",
+            "MD5": "42a76917e67889de6d20d313efccabac"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
+          "id": "journeymap:journeymap:1.21.4-6.0.0-beta.47@jar",
+          "name": "Journeymap",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3514383,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/optionalon/journeymap-fabric-1.21.4-6.0.0-beta.47.jar",
+            "MD5": "8b092f8cca0a96d80eb8eeea24b5ebfd"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
+          "id": "com.terraformersmc:modmenu:13.0.3@jar",
+          "name": "Mod Menu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1050777,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/required/modmenu-13.0.3.jar",
+            "MD5": "e8884b37fe775f30a0121c4fbdfb32ac"
+          }
+        },
+        {
+          "id": "net.caffeinemc.mods:sodium:0.6.13+mc1.21.4@jar",
+          "name": "Sodium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1306799,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/required/sodium-fabric-0.6.13+mc1.21.4.jar",
+            "MD5": "28922a78d1876ee062e3265f10abcc46"
+          }
+        },
+        {
+          "id": "de.maxhenkel:voicechat:1.21.4-2.6.11@jar",
+          "name": "Simple Voice Chat",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 5348552,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/required/voicechat-fabric-1.21.4-2.6.11.jar",
+            "MD5": "bab3037d20cb5664cbc41d61df5fc895"
+          }
+        },
+        {
+          "id": "dev.isxander.yacl3.platform:yet_another_config_lib_v3:3.8.2+1.21.4-fabric@jar",
+          "name": "YetAnotherConfigLib",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1130824,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/required/yet_another_config_lib_v3-3.8.2+1.21.4-fabric.jar",
+            "MD5": "892f173cfd0619203438efcc9dcf0014"
+          }
+        },
+        {
+          "id": "dev.isxander:zoomify:2.14.2+1.21.3@jar",
+          "name": "Zoomify",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 807977,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/optionalon/Zoomify-2.14.2+1.21.3.jar",
+            "MD5": "3b501d83e685e5cc6c7a2e339145434a"
+          },
+          "required": {
+            "value": false
+          }
+        },
+        {
+          "id": "cubes-without-borders.json",
+          "name": "cubes-without-borders.json",
+          "type": "File",
+          "artifact": {
+            "size": 209,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/cubes-without-borders.json",
+            "MD5": "6fd38dd98b555645a417b64eb141af98",
+            "path": "config/cubes-without-borders.json"
+          }
+        },
+        {
+          "id": "indigo-renderer.properties",
+          "name": "indigo-renderer.properties",
+          "type": "File",
+          "artifact": {
+            "size": 290,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/fabric/indigo-renderer.properties",
+            "MD5": "e21d0c7bf0dba2fd5f886ea404485d95",
+            "path": "config/fabric/indigo-renderer.properties"
+          }
+        },
+        {
+          "id": "iris-excluded.json",
+          "name": "iris-excluded.json",
+          "type": "File",
+          "artifact": {
+            "size": 31,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/iris-excluded.json",
+            "MD5": "670592b1394f12ab96d8432f14ac8dd9",
+            "path": "config/iris-excluded.json"
+          }
+        },
+        {
+          "id": "iris.properties",
+          "name": "iris.properties",
+          "type": "File",
+          "artifact": {
+            "size": 281,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/iris.properties",
+            "MD5": "73128f6038b3be4f56aa5175c31055ca",
+            "path": "config/iris.properties"
+          }
+        },
+        {
+          "id": "hide-blocks.json",
+          "name": "hide-blocks.json",
+          "type": "File",
+          "artifact": {
+            "size": 149,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/hide-blocks.json",
+            "MD5": "83c9f405ab4ae1427f76ab4a30a16644",
+            "path": "config/jade/hide-blocks.json"
+          }
+        },
+        {
+          "id": "hide-entities.json",
+          "name": "hide-entities.json",
+          "type": "File",
+          "artifact": {
+            "size": 243,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/hide-entities.json",
+            "MD5": "a52182a33844468228bdbc58dbe5a73a",
+            "path": "config/jade/hide-entities.json"
+          }
+        },
+        {
+          "id": "jade.json",
+          "name": "jade.json",
+          "type": "File",
+          "artifact": {
+            "size": 3469,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/jade.json",
+            "MD5": "dca41cf49461ca1cbcdbc55ed10a4ea1",
+            "path": "config/jade/jade.json"
+          }
+        },
+        {
+          "id": "jade.json",
+          "name": "jade.json",
+          "type": "File",
+          "artifact": {
+            "size": 3201,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/profiles/1/jade.json",
+            "MD5": "5e1cae408d9ccd215523cc1e6c3ee0bd",
+            "path": "config/jade/profiles/1/jade.json"
+          }
+        },
+        {
+          "id": "jade.json",
+          "name": "jade.json",
+          "type": "File",
+          "artifact": {
+            "size": 3201,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/profiles/2/jade.json",
+            "MD5": "5e1cae408d9ccd215523cc1e6c3ee0bd",
+            "path": "config/jade/profiles/2/jade.json"
+          }
+        },
+        {
+          "id": "jade.json",
+          "name": "jade.json",
+          "type": "File",
+          "artifact": {
+            "size": 3201,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/profiles/3/jade.json",
+            "MD5": "5e1cae408d9ccd215523cc1e6c3ee0bd",
+            "path": "config/jade/profiles/3/jade.json"
+          }
+        },
+        {
+          "id": "sort-order.json",
+          "name": "sort-order.json",
+          "type": "File",
+          "artifact": {
+            "size": 2048,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/sort-order.json",
+            "MD5": "e595187fec291c545ef44be4d540d572",
+            "path": "config/jade/sort-order.json"
+          }
+        },
+        {
+          "id": "usernamecache.json",
+          "name": "usernamecache.json",
+          "type": "File",
+          "artifact": {
+            "size": 105,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/usernamecache.json",
+            "MD5": "3d3945ceacf521cde319e9ac6d337364",
+            "path": "config/jade/usernamecache.json"
+          }
+        },
+        {
+          "id": "modmenu.json",
+          "name": "modmenu.json",
+          "type": "File",
+          "artifact": {
+            "size": 840,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/modmenu.json",
+            "MD5": "6f801fc101c146e1c993f05544858c34",
+            "path": "config/modmenu.json"
+          }
+        },
+        {
+          "id": "sodium-fingerprint.json",
+          "name": "sodium-fingerprint.json",
+          "type": "File",
+          "artifact": {
+            "size": 427,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/sodium-fingerprint.json",
+            "MD5": "11bb290859a901081facc0fc1e94ebf8",
+            "path": "config/sodium-fingerprint.json"
+          }
+        },
+        {
+          "id": "sodium-mixins.properties",
+          "name": "sodium-mixins.properties",
+          "type": "File",
+          "artifact": {
+            "size": 258,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/sodium-mixins.properties",
+            "MD5": "a5b6a84e034d60be869ae33f2dba4e2b",
+            "path": "config/sodium-mixins.properties"
+          }
+        },
+        {
+          "id": "sodium-options.json",
+          "name": "sodium-options.json",
+          "type": "File",
+          "artifact": {
+            "size": 685,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/sodium-options.json",
+            "MD5": "3ce98b9fd30ed0d3f7b5d81fac1f2511",
+            "path": "config/sodium-options.json"
+          }
+        },
+        {
+          "id": "category-volumes.properties",
+          "name": "category-volumes.properties",
+          "type": "File",
+          "artifact": {
+            "size": 46,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/voicechat/category-volumes.properties",
+            "MD5": "47731f53ffef4a8a57c766a8091a5651",
+            "path": "config/voicechat/category-volumes.properties"
+          }
+        },
+        {
+          "id": "player-volumes.properties",
+          "name": "player-volumes.properties",
+          "type": "File",
+          "artifact": {
+            "size": 44,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/voicechat/player-volumes.properties",
+            "MD5": "881435f0ba9a0f1af1d2082d1298dcc4",
+            "path": "config/voicechat/player-volumes.properties"
+          }
+        },
+        {
+          "id": "translations.properties",
+          "name": "translations.properties",
+          "type": "File",
+          "artifact": {
+            "size": 1182,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/voicechat/translations.properties",
+            "MD5": "4af29bbbf5267fe4298e80c2e6ebca63",
+            "path": "config/voicechat/translations.properties"
+          }
+        },
+        {
+          "id": "username-cache.json",
+          "name": "username-cache.json",
+          "type": "File",
+          "artifact": {
+            "size": 2,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/voicechat/username-cache.json",
+            "MD5": "99914b932bd37a50b983c5e7c90ae93b",
+            "path": "config/voicechat/username-cache.json"
+          }
+        },
+        {
+          "id": "voicechat-client.properties",
+          "name": "voicechat-client.properties",
+          "type": "File",
+          "artifact": {
+            "size": 4901,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/voicechat/voicechat-client.properties",
+            "MD5": "87b201d0ee0133680f0172d04142e2a6",
+            "path": "config/voicechat/voicechat-client.properties"
+          }
+        },
+        {
+          "id": "voicechat-server.properties",
+          "name": "voicechat-server.properties",
+          "type": "File",
+          "artifact": {
+            "size": 2442,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/voicechat/voicechat-server.properties",
+            "MD5": "79ec380435a08f9e52bd20392bfda34b",
+            "path": "config/voicechat/voicechat-server.properties"
+          }
+        },
+        {
+          "id": "yacl.json5",
+          "name": "yacl.json5",
+          "type": "File",
+          "artifact": {
+            "size": 250,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/yacl.json5",
+            "MD5": "9378f7cef65c5208431350700cf83a11",
+            "path": "config/yacl.json5"
+          }
+        },
+        {
+          "id": "zoomify.json",
+          "name": "zoomify.json",
+          "type": "File",
+          "artifact": {
+            "size": 713,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/zoomify.json",
+            "MD5": "9724d512b38a85f4e133cf9e5dba357f",
+            "path": "config/zoomify.json"
+          }
+        },
+        {
+          "id": "options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 6270,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/options.txt",
+            "MD5": "f0db647293e28d3672ae1ea2eff3f9b3",
+            "path": "options.txt"
+          }
+        },
+        {
+          "id": "§6Immersive§8_§6Interfaces§8.zip",
+          "name": "§6Immersive§8_§6Interfaces§8.zip",
+          "type": "File",
+          "artifact": {
+            "size": 1195419,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/resourcepacks/%C2%A76Immersive%C2%A78_%C2%A76Interfaces%C2%A78.zip",
+            "MD5": "99cc6588027bd10150073c3fde01d89a",
+            "path": "resourcepacks/§6Immersive§8_§6Interfaces§8.zip"
+          }
+        },
+        {
+          "id": "servers.dat",
+          "name": "servers.dat",
+          "type": "File",
+          "artifact": {
+            "size": 3900,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/servers.dat",
+            "MD5": "8d0e3cc65ac52ec4d369464081b62332",
+            "path": "servers.dat"
+          }
+        },
+        {
+          "id": "상옵쉐이더.zip",
+          "name": "상옵쉐이더.zip",
+          "type": "File",
+          "artifact": {
+            "size": 8301317,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/shaderpacks/%EC%83%81%EC%98%B5%EC%89%90%EC%9D%B4%EB%8D%94.zip",
+            "MD5": "f77fadf6045e18bab72343ba75438c41",
+            "path": "shaderpacks/상옵쉐이더.zip"
+          }
+        },
+        {
+          "id": "중옵쉐이더.zip",
+          "name": "중옵쉐이더.zip",
+          "type": "File",
+          "artifact": {
+            "size": 456332,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/shaderpacks/%EC%A4%91%EC%98%B5%EC%89%90%EC%9D%B4%EB%8D%94.zip",
+            "MD5": "576ef06da170458879f3a03e685d487a",
+            "path": "shaderpacks/중옵쉐이더.zip"
+          }
+        },
+        {
+          "id": "하옵쉐이더.zip",
+          "name": "하옵쉐이더.zip",
+          "type": "File",
+          "artifact": {
+            "size": 7062638,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/shaderpacks/%ED%95%98%EC%98%B5%EC%89%90%EC%9D%B4%EB%8D%94.zip",
+            "MD5": "8faeb04d9953c9b10b0794acafc4c1aa",
+            "path": "shaderpacks/하옵쉐이더.zip"
+          }
+        }
+      ]
+    }
+  ]
+}

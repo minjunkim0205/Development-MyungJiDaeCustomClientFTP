@@ -1,0 +1,11 @@
+{
+  "$schema": "file:///C:/Users%20Files/mjk/Game/Minecraft/Java/MyungJiDae%20Project/Development-MyungJiDaeCustomClientFTP/myeongjidae/schemas/DistroMetaSchema.schema.json",
+  "meta": {
+    "rss": "<LINK TO RSS FEED>",
+    "discord": {
+      "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+      "smallImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+      "smallImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+    }
+  }
+}
