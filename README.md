@@ -19,7 +19,7 @@ Example
 ```properties
 JAVA_EXECUTABLE=C:\Program Files\Eclipse Adoptium\jdk-17.0.12.7-hotspot\bin\java.exe
 ROOT=D:\TestRoot2
-BASE_URL=http://localhost:8080/
+BASE_URL=http://myeongjidae.kro.kr:8080/
 HELIOS_DATA_FOLDER=C:\Users\user\AppData\Roaming\Helios Launcher
 ```
 
@@ -291,13 +291,13 @@ Sample:
     "name": "Test (Minecraft 1.12.2)",
     "description": "Test Running Minecraft 1.12.2 (Forge v14.23.5.2854)",
     "icon": "How to set the server icon: https://github.com/dscalzi/Nebula#setting-the-server-icon",
-    "address": "localhost:25565",
+    "address": "myeongjidae.kro.kr:25565",
     "discord": {
       "shortId": "1.12.2 Test Server",
       "largeImageText": "1.12.2 Test Server",
       "largeImageKey": "seal-circle"
     },
-    "mainServer": false,
+    "mainServer": true,
     "autoconnect": true
   },
   "forge": {

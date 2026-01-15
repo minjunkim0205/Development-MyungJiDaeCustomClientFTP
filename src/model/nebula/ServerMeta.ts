@@ -26,14 +26,14 @@ export function getDefaultServerMeta(id: string, version: string, options?: Serv
             name: `${id} (Minecraft ${version})`,
             description: `${id} Running Minecraft ${version}`,
             icon: 'How to set the server icon: https://github.com/dscalzi/Nebula#setting-the-server-icon',
-            address: 'localhost:25565',
+            address: 'myeongjidae.kro.kr:25565',
             discord: {
                 shortId: '<FILL IN OR REMOVE DISCORD OBJECT>',
                 largeImageText: '<FILL IN OR REMOVE DISCORD OBJECT>',
                 largeImageKey: '<FILL IN OR REMOVE DISCORD OBJECT>'
             },
-            mainServer: false,
-            autoconnect: false
+            mainServer: true,
+            autoconnect: true
         }
     }
 

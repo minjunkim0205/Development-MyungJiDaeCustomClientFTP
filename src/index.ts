@@ -34,7 +34,7 @@ function getBaseURL(): string {
     let baseUrl = process.env.BASE_URL!
     // Users must provide protocol in all other instances.
     if (!baseUrl.includes('//')) {
-        if (baseUrl.toLowerCase().startsWith('localhost')) {
+        if (baseUrl.toLowerCase().startsWith('myeongjidae.kro.kr')) {
             baseUrl = 'http://' + baseUrl
         } else {
             throw new TypeError('Please provide a URL protocol (ex. http:// or https://)')

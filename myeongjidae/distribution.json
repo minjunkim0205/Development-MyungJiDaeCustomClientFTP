@@ -13,15 +13,15 @@
       "description": "myeongjidae Running Minecraft 1.21.4 (Fabric v0.18.4)",
       "icon": null,
       "version": "1.0.0",
-      "address": "localhost:25565",
+      "address": "myeongjidae.kro.kr:25565",
       "minecraftVersion": "1.21.4",
       "discord": {
         "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
         "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
         "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
       },
-      "mainServer": false,
-      "autoconnect": false,
+      "mainServer": true,
+      "autoconnect": true,
       "modules": [
         {
           "id": "net.fabricmc:fabric-loader:0.18.4",
@@ -136,6 +136,16 @@
             "size": 1152857,
             "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/required/cloth-config-17.0.144-fabric.jar",
             "MD5": "07b7d5bc15bdc7387cf8890d0c460b54"
+          }
+        },
+        {
+          "id": "mjk.custominitialoptions:custominitialoptions:1.1.1@jar",
+          "name": "CustomInitialOptions",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1828363,
+            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/fabricmods/required/custom-initial-options-1.1.1.jar",
+            "MD5": "12d439a9eb7a07a45bb06302b78ff9fa"
           }
         },
         {
@@ -285,281 +295,6 @@
           }
         },
         {
-          "id": "cubes-without-borders.json",
-          "name": "cubes-without-borders.json",
-          "type": "File",
-          "artifact": {
-            "size": 209,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/cubes-without-borders.json",
-            "MD5": "6fd38dd98b555645a417b64eb141af98",
-            "path": "config/cubes-without-borders.json"
-          }
-        },
-        {
-          "id": "indigo-renderer.properties",
-          "name": "indigo-renderer.properties",
-          "type": "File",
-          "artifact": {
-            "size": 290,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/fabric/indigo-renderer.properties",
-            "MD5": "e21d0c7bf0dba2fd5f886ea404485d95",
-            "path": "config/fabric/indigo-renderer.properties"
-          }
-        },
-        {
-          "id": "iris-excluded.json",
-          "name": "iris-excluded.json",
-          "type": "File",
-          "artifact": {
-            "size": 31,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/iris-excluded.json",
-            "MD5": "670592b1394f12ab96d8432f14ac8dd9",
-            "path": "config/iris-excluded.json"
-          }
-        },
-        {
-          "id": "iris.properties",
-          "name": "iris.properties",
-          "type": "File",
-          "artifact": {
-            "size": 281,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/iris.properties",
-            "MD5": "73128f6038b3be4f56aa5175c31055ca",
-            "path": "config/iris.properties"
-          }
-        },
-        {
-          "id": "hide-blocks.json",
-          "name": "hide-blocks.json",
-          "type": "File",
-          "artifact": {
-            "size": 149,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/hide-blocks.json",
-            "MD5": "83c9f405ab4ae1427f76ab4a30a16644",
-            "path": "config/jade/hide-blocks.json"
-          }
-        },
-        {
-          "id": "hide-entities.json",
-          "name": "hide-entities.json",
-          "type": "File",
-          "artifact": {
-            "size": 243,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/hide-entities.json",
-            "MD5": "a52182a33844468228bdbc58dbe5a73a",
-            "path": "config/jade/hide-entities.json"
-          }
-        },
-        {
-          "id": "jade.json",
-          "name": "jade.json",
-          "type": "File",
-          "artifact": {
-            "size": 3469,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/jade.json",
-            "MD5": "dca41cf49461ca1cbcdbc55ed10a4ea1",
-            "path": "config/jade/jade.json"
-          }
-        },
-        {
-          "id": "jade.json",
-          "name": "jade.json",
-          "type": "File",
-          "artifact": {
-            "size": 3201,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/profiles/1/jade.json",
-            "MD5": "5e1cae408d9ccd215523cc1e6c3ee0bd",
-            "path": "config/jade/profiles/1/jade.json"
-          }
-        },
-        {
-          "id": "jade.json",
-          "name": "jade.json",
-          "type": "File",
-          "artifact": {
-            "size": 3201,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/profiles/2/jade.json",
-            "MD5": "5e1cae408d9ccd215523cc1e6c3ee0bd",
-            "path": "config/jade/profiles/2/jade.json"
-          }
-        },
-        {
-          "id": "jade.json",
-          "name": "jade.json",
-          "type": "File",
-          "artifact": {
-            "size": 3201,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/profiles/3/jade.json",
-            "MD5": "5e1cae408d9ccd215523cc1e6c3ee0bd",
-            "path": "config/jade/profiles/3/jade.json"
-          }
-        },
-        {
-          "id": "sort-order.json",
-          "name": "sort-order.json",
-          "type": "File",
-          "artifact": {
-            "size": 2048,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/sort-order.json",
-            "MD5": "e595187fec291c545ef44be4d540d572",
-            "path": "config/jade/sort-order.json"
-          }
-        },
-        {
-          "id": "usernamecache.json",
-          "name": "usernamecache.json",
-          "type": "File",
-          "artifact": {
-            "size": 105,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/jade/usernamecache.json",
-            "MD5": "3d3945ceacf521cde319e9ac6d337364",
-            "path": "config/jade/usernamecache.json"
-          }
-        },
-        {
-          "id": "modmenu.json",
-          "name": "modmenu.json",
-          "type": "File",
-          "artifact": {
-            "size": 840,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/modmenu.json",
-            "MD5": "6f801fc101c146e1c993f05544858c34",
-            "path": "config/modmenu.json"
-          }
-        },
-        {
-          "id": "sodium-fingerprint.json",
-          "name": "sodium-fingerprint.json",
-          "type": "File",
-          "artifact": {
-            "size": 427,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/sodium-fingerprint.json",
-            "MD5": "11bb290859a901081facc0fc1e94ebf8",
-            "path": "config/sodium-fingerprint.json"
-          }
-        },
-        {
-          "id": "sodium-mixins.properties",
-          "name": "sodium-mixins.properties",
-          "type": "File",
-          "artifact": {
-            "size": 258,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/sodium-mixins.properties",
-            "MD5": "a5b6a84e034d60be869ae33f2dba4e2b",
-            "path": "config/sodium-mixins.properties"
-          }
-        },
-        {
-          "id": "sodium-options.json",
-          "name": "sodium-options.json",
-          "type": "File",
-          "artifact": {
-            "size": 685,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/sodium-options.json",
-            "MD5": "3ce98b9fd30ed0d3f7b5d81fac1f2511",
-            "path": "config/sodium-options.json"
-          }
-        },
-        {
-          "id": "category-volumes.properties",
-          "name": "category-volumes.properties",
-          "type": "File",
-          "artifact": {
-            "size": 46,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/voicechat/category-volumes.properties",
-            "MD5": "47731f53ffef4a8a57c766a8091a5651",
-            "path": "config/voicechat/category-volumes.properties"
-          }
-        },
-        {
-          "id": "player-volumes.properties",
-          "name": "player-volumes.properties",
-          "type": "File",
-          "artifact": {
-            "size": 44,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/voicechat/player-volumes.properties",
-            "MD5": "881435f0ba9a0f1af1d2082d1298dcc4",
-            "path": "config/voicechat/player-volumes.properties"
-          }
-        },
-        {
-          "id": "translations.properties",
-          "name": "translations.properties",
-          "type": "File",
-          "artifact": {
-            "size": 1182,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/voicechat/translations.properties",
-            "MD5": "4af29bbbf5267fe4298e80c2e6ebca63",
-            "path": "config/voicechat/translations.properties"
-          }
-        },
-        {
-          "id": "username-cache.json",
-          "name": "username-cache.json",
-          "type": "File",
-          "artifact": {
-            "size": 2,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/voicechat/username-cache.json",
-            "MD5": "99914b932bd37a50b983c5e7c90ae93b",
-            "path": "config/voicechat/username-cache.json"
-          }
-        },
-        {
-          "id": "voicechat-client.properties",
-          "name": "voicechat-client.properties",
-          "type": "File",
-          "artifact": {
-            "size": 4901,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/voicechat/voicechat-client.properties",
-            "MD5": "87b201d0ee0133680f0172d04142e2a6",
-            "path": "config/voicechat/voicechat-client.properties"
-          }
-        },
-        {
-          "id": "voicechat-server.properties",
-          "name": "voicechat-server.properties",
-          "type": "File",
-          "artifact": {
-            "size": 2442,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/voicechat/voicechat-server.properties",
-            "MD5": "79ec380435a08f9e52bd20392bfda34b",
-            "path": "config/voicechat/voicechat-server.properties"
-          }
-        },
-        {
-          "id": "yacl.json5",
-          "name": "yacl.json5",
-          "type": "File",
-          "artifact": {
-            "size": 250,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/yacl.json5",
-            "MD5": "9378f7cef65c5208431350700cf83a11",
-            "path": "config/yacl.json5"
-          }
-        },
-        {
-          "id": "zoomify.json",
-          "name": "zoomify.json",
-          "type": "File",
-          "artifact": {
-            "size": 713,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/config/zoomify.json",
-            "MD5": "9724d512b38a85f4e133cf9e5dba357f",
-            "path": "config/zoomify.json"
-          }
-        },
-        {
-          "id": "options.txt",
-          "name": "options.txt",
-          "type": "File",
-          "artifact": {
-            "size": 6270,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/options.txt",
-            "MD5": "f0db647293e28d3672ae1ea2eff3f9b3",
-            "path": "options.txt"
-          }
-        },
-        {
           "id": "§6Immersive§8_§6Interfaces§8.zip",
           "name": "§6Immersive§8_§6Interfaces§8.zip",
           "type": "File",
@@ -568,17 +303,6 @@
             "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/resourcepacks/%C2%A76Immersive%C2%A78_%C2%A76Interfaces%C2%A78.zip",
             "MD5": "99cc6588027bd10150073c3fde01d89a",
             "path": "resourcepacks/§6Immersive§8_§6Interfaces§8.zip"
-          }
-        },
-        {
-          "id": "servers.dat",
-          "name": "servers.dat",
-          "type": "File",
-          "artifact": {
-            "size": 3900,
-            "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/servers.dat",
-            "MD5": "8d0e3cc65ac52ec4d369464081b62332",
-            "path": "servers.dat"
           }
         },
         {
@@ -608,9 +332,9 @@
           "name": "하옵쉐이더.zip",
           "type": "File",
           "artifact": {
-            "size": 7062638,
+            "size": 1124960,
             "url": "http://minjunkim0205.iptime.org:8080/servers/myeongjidae-1.21.4/files/shaderpacks/%ED%95%98%EC%98%B5%EC%89%90%EC%9D%B4%EB%8D%94.zip",
-            "MD5": "8faeb04d9953c9b10b0794acafc4c1aa",
+            "MD5": "3fcde69c80272216987dc64f91d13c3f",
             "path": "shaderpacks/하옵쉐이더.zip"
           }
         }
